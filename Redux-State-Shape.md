@@ -6,7 +6,7 @@ store = {
     // Refer to your API Docs to get more information.
     allSpots: {
       [spotId]: {
-             "id": 1,
+      "id": 1,
       "ownerId": 1,
       "address": "123 Disney Lane",
       "city": "San Francisco",
@@ -25,7 +25,7 @@ store = {
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
-     "id": 1,
+  "id": 1,
   "ownerId": 1,
   "address": "123 Disney Lane",
   "city": "San Francisco",
@@ -37,10 +37,10 @@ store = {
   "description": "Place where web developers are created",
   "price": 123,
   "createdAt": "2021-11-19 20:39:36",
-  "updatedAt": "2021-11-19 20:39:36" ,
+  "updatedAt": "2021-11-19 20:39:36",
   "numReviews": 5,
   "avgStarRating": 4.5,
-      SpotImages: [ {
+   SpotImages: [ {
       "id": 1,
       "url": "image url",
       "preview": true
@@ -50,8 +50,8 @@ store = {
       "url": "image url",
       "preview": false
     }],
-      Owner: {
-         "id": 1,
+   Owner: {
+    "id": 1,
     "firstName": "John",
     "lastName": "Smith",
       },
@@ -63,19 +63,19 @@ store = {
     // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
-          "id": 1,
+      "id": 1,
       "userId": 1,
       "spotId": 1,
       "review": "This was an awesome spot!",
       "stars": 5,
       "createdAt": "2021-11-19 20:39:36",
       "updatedAt": "2021-11-19 20:39:36" ,        
-User: {
-          "id": 1,
+      User: {
+        "id": 1,
         "firstName": "John",
         "lastName": "Smith"
         },
-        ReviewImages: [    {
+      ReviewImages: [{
           "id": 1,
           "url": "image url"
         }],
@@ -84,20 +84,20 @@ User: {
     // When on the user's reviews, use the user slice.
     user: {
       [reviewId]: {
-        "id": 1,
+      "id": 1,
       "userId": 1,
       "spotId": 1,
       "review": "This was an awesome spot!",
       "stars": 5,
       "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36" 
-        User: {
-          "id": 1,
+      "updatedAt": "2021-11-19 20:39:36",
+       User: {
+        "id": 1,
         "firstName": "John",
         "lastName": "Smith"
         },
-        Spot: {
-          "id": 1,
+       Spot: {
+        "id": 1,
         "ownerId": 1,
         "address": "123 Disney Lane",
         "city": "San Francisco",
