@@ -5,3 +5,5 @@ Click above to view the RESTful endpoints for server requests.
 
 ### [Database Schema](https://github.com/dion-pham/airbnb-project/wiki/Database-Schema)
 Click above to view a visual diagram to the database schema.
+
+### [Features List](https://github.com/dion-pham/airbnb-project/wiki/Features-List)
