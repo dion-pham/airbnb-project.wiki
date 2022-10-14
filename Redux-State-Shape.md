@@ -1,47 +1,100 @@
 ```js
 store = {
   session: {},
-  spots: {
-    // Notice there are two slices of state within spots. This is to handle your two different routes for getting a spot.
-    // Refer to your API Docs to get more information.
+  Spots: {
     allSpots: {
       [spotId]: {
-        spotData,
-      },
+      "ownerId": ,
+      "address":,
+      "city":,
+      "state":,
+      "country":,
+      "lat":,
+      "lng":,
+      "name":,
+      "description":,
+      "price":,
+      "createdAt":,
+      "updatedAt":,
+      "avgRating":,
+      "previewImage":
     },
-    // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
-      spotData,
-      SpotImages: [imagesData],
+      "ownerId": ,
+      "address":,
+      "city":,
+      "state":,
+      "country":,
+      "lat":,
+      "lng":,
+      "name":,
+      "description":,
+      "price":,
+      "createdAt":,
+      "updatedAt":,
+      "numReviews":,
+      "previewImage":,
+      "avgStarRating":
+      SpotImages: [ 
+   {
+      "id":,
+      "url":,
+      "preview":,
+    },
+    {
+      "id":,
+      "url":,
+      "preview":
+    }],
       Owner: {
-        ownerData,
+           "id": ,
+    "firstName": ,
+    "lastName": 
       },
     },
   },
-  // Again the idea here is two have separate slices for the different data responses you receive from your routes.
-  // For example, you could use each of these slices specifically for the component you are dealing with on the frontend.
   reviews: {
-    // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
-        reviewData,
+       "id": 1,
+      "userId": 1,
+      "spotId": 1,
+      "review": "This was an awesome spot!",
+      "stars": 5,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36" ,
         User: {
-          userData,
+          "id": 1,
+        "firstName": "John",
+        "lastName": "Smith"
         },
-        ReviewImages: [imagesData],
+        ReviewImages: [  {
+          "id": 1,
+          "url": "image url"
+        }],
       },
     },
-    // When on the user's reviews, use the user slice.
     user: {
       [reviewId]: {
-        reviewData,
+        "id": 1,
+      "userId": 1,
+      "spotId": 1,
+      "review": "This was an awesome spot!",
+      "stars": 5,
+      "createdAt": "2021-11-19 20:39:36",
+      "updatedAt": "2021-11-19 20:39:36" ,
         User: {
-          userData,
+         "id": 1,
+        "firstName": "John",
+        "lastName": "Smith"
         },
         Spot: {
           spotData,
         },
-        ReviewImages: [imagesData],
+        ReviewImages: [  {
+          "id": 1,
+          "url": "image url"
+        }],
       },
     },
   },
