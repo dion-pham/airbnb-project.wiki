@@ -10,3 +10,5 @@ Click above to view a visual diagram to the database schema.
 
 ### [Features List](https://github.com/dion-pham/airbnb-project/wiki/Features-List)
 Click above for details of the features to be implemented in this clone.
+
+### [Redux State Shape](https://github.com/dion-pham/airbnb-project/wiki/Redux-State-Shape)
