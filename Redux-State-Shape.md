@@ -6,54 +6,54 @@ store = {
     // Refer to your API Docs to get more information.
     allSpots: {
       [spotId]: {
-      "id": 1,
-      "ownerId": 1,
-      "address": "123 Disney Lane",
-      "city": "San Francisco",
-      "state": "California",
-      "country": "United States of America",
-      "lat": 37.7645358,
-      "lng": -122.4730327,
-      "name": "App Academy",
-      "description": "Place where web developers are created",
-      "price": 123,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36",
-      "avgRating": 4.5,
-      "previewImage": "image url"
+          id,
+          ownerId,
+          address,
+          city,
+          state,
+          country,
+          lat,
+          lng,
+          name,
+          description,
+          price,
+          createdAt,
+          updatedAt,
+          avgRating,
+          previewImage
       },
     },
     // Notice singleSpot has more data that the allSpots slice. Review your API Docs for more information.
     singleSpot: {
-  "id": 1,
-  "ownerId": 1,
-  "address": "123 Disney Lane",
-  "city": "San Francisco",
-  "state": "California",
-  "country": "United States of America",
-  "lat": 37.7645358,
-  "lng": -122.4730327,
-  "name": "App Academy",
-  "description": "Place where web developers are created",
-  "price": 123,
-  "createdAt": "2021-11-19 20:39:36",
-  "updatedAt": "2021-11-19 20:39:36",
-  "numReviews": 5,
-  "avgStarRating": 4.5,
-   SpotImages: [ {
-      "id": 1,
-      "url": "image url",
-      "preview": true
-    },
-    {
-      "id": 2,
-      "url": "image url",
-      "preview": false
-    }],
-   Owner: {
-    "id": 1,
-    "firstName": "John",
-    "lastName": "Smith",
+       id,
+       ownerId,
+       address,
+       city,
+       state,
+       country,
+       lat,
+       lng,
+       name,
+       description,
+       price,
+       createdAt,
+       updatedAt,
+       numReviews,
+       avgStarRating,
+       SpotImages: [ {
+          id,
+          url,
+          preview,
+        },
+        {
+          id,
+          url,
+          preview
+        }],
+      Owner: {
+         id,
+         firstName,
+         lastName,
       },
     },
   },
@@ -63,55 +63,55 @@ store = {
     // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
-      "id": 1,
-      "userId": 1,
-      "spotId": 1,
-      "review": "This was an awesome spot!",
-      "stars": 5,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36" ,        
-      User: {
-        "id": 1,
-        "firstName": "John",
-        "lastName": "Smith"
+         id,
+         userId,
+         spotId,
+         review,
+         stars,
+         createdAt,
+         updatedAt,
+         User: {
+             id,
+             firstName,
+             lastName
         },
-      ReviewImages: [{
-          "id": 1,
-          "url": "image url"
+         ReviewImages: [{
+             id, 
+             url
         }],
       },
     },
     // When on the user's reviews, use the user slice.
     user: {
       [reviewId]: {
-      "id": 1,
-      "userId": 1,
-      "spotId": 1,
-      "review": "This was an awesome spot!",
-      "stars": 5,
-      "createdAt": "2021-11-19 20:39:36",
-      "updatedAt": "2021-11-19 20:39:36",
-       User: {
-        "id": 1,
-        "firstName": "John",
-        "lastName": "Smith"
+          id,
+          userId,
+          spotId,
+          review,
+          stars,
+          createdAt,
+          updatedAt,
+          User: {
+             id,
+             firstName,
+             lastName
         },
-       Spot: {
-        "id": 1,
-        "ownerId": 1,
-        "address": "123 Disney Lane",
-        "city": "San Francisco",
-        "state": "California",
-        "country": "United States of America",
-        "lat": 37.7645358,
-        "lng": -122.4730327,
-        "name": "App Academy",
-        "price": 123,
-        "previewImage": "image url"
+          Spot: {
+             id,
+             ownerId,
+             address,
+             city,
+             state,
+             country,
+             lat,
+             lng,
+             name,
+             price,
+             previewImage
         },
-        ReviewImages: [ {
-          "id": 1,
-          "url": "image url"
+          ReviewImages: [ {
+             id,
+             url
         }],
       },
 
