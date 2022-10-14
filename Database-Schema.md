@@ -1,0 +1,1 @@
+[Schema](https://github.com/dion-pham/airbnb-project/blob/main/assets/images/airbnb-schemav2.png)
